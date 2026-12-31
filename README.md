@@ -1,62 +1,57 @@
 # HUJARMI LAB
 
-**Technology & Innovation**
+**Technology & Innovation** — *Explore. Experiment. Engineer.*
 
-> Explore. Experiment. Engineer.
+HUJARMI LAB is an independent personal technology platform exploring software engineering, artificial intelligence, cloud infrastructure, and digital innovation.
 
-HUJARMI LAB is the personal technology platform of Hujarmi: an independent space to document software development, artificial intelligence, cloud infrastructure, networking, automation, and technology experiments.
+## Website
 
-This repository is the source of truth for the brand direction, visual identity, website design, and technical implementation plan.
+The initial Next.js application is now in the repository.
 
-## Brand positioning
+### Run locally
 
-**Personal Technology & Innovation Lab**
+```bash
+npm install
+npm run dev
+```
 
-The platform presents real projects, practical experiments, technical knowledge, and an ongoing technology journey. It should feel like a professional independent technology lab—not a generic CV template or a corporate agency website.
+Open http://localhost:3000.
 
-## Core pillars
+### Quality checks
 
-1. **Software Engineering** — desktop, mobile, and web applications.
-2. **Artificial Intelligence** — AI tools, LLMs, agents, and automation.
-3. **Cloud & Infrastructure** — cloud platforms, servers, networking, and virtualization.
-4. **Innovation Lab** — prototypes, research, experiments, and technical notes.
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
 
-## Website experience
+## Brand and product documentation
 
-- English-language website.
-- Futuristic, premium, professional visual direction.
-- Dark-first interface using midnight navy, electric blue, and neon cyan.
-- Responsive across desktop, tablet, and mobile.
-- Clear project status and honest descriptions; experiments must not be presented as production-ready products unless they are.
-- Performance, accessibility, and search discoverability are priorities.
+- [Brand guidelines](docs/brand-guidelines.md)
+- [Homepage design](docs/homepage-design.md)
+- [Technical specification](docs/technical-specification.md)
 
-## Planned navigation
+## Main disciplines
 
-Home · About · Expertise · Projects · Innovation Lab · Insights · Contact
+1. Software Engineering
+2. Artificial Intelligence & Automation
+3. Cloud Infrastructure
+4. Innovation Lab
 
-## Proposed technology stack
+## Featured work
+
+The homepage currently presents Kontrakanku, RookArena, KaggleOS, and RR-CloudLab as in-development or experimental work. Project details and statuses should be updated as their implementation changes.
+
+## Technology
 
 - Next.js
+- React
 - TypeScript
-- Tailwind CSS
-- Motion for restrained interface animation
-- Lucide icons
-- MDX for project and article content
-- GitHub for source control
-- Cloudflare Workers with the OpenNext adapter for deployment
+- CSS design system
+- GitHub Actions for continuous integration
 
-The initial version is intentionally planned without a database or unnecessary backend services. Content can begin as MDX and static assets.
+Cloudflare deployment is not configured yet. The final production domain is also not configured; metadata will be updated when a domain is selected.
 
-## Repository documentation
+## Current status
 
-- [Brand Guidelines](docs/brand-guidelines.md)
-- [Homepage Design](docs/homepage-design.md)
-- [Technical Specification](docs/technical-specification.md)
-
-## Project status
-
-**Phase:** Brand and design documentation  
-**Implementation:** Not started  
-**Deployment:** Not configured
-
-All design descriptions in this repository are the approved direction for the first implementation, not a claim that the website has already been built or deployed.
+The first homepage implementation and SVG brand assets are committed. This is an initial frontend foundation, not a verified production release. Automated checks are being added; deployment and cross-device browser testing remain outstanding.
