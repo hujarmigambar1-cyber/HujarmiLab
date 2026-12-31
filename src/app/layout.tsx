@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hujarmilab.com"),
   title: { default: "HUJARMI LAB — Technology & Innovation", template: "%s | HUJARMI LAB" },
   description: "An independent technology platform exploring software engineering, artificial intelligence, cloud infrastructure, and digital innovation.",
   applicationName: "HUJARMI LAB",
