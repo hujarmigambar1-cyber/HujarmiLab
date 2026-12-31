@@ -1,3 +1,12 @@
 import type { NextConfig } from "next";
-const nextConfig: NextConfig = { poweredByHeader: false };
+
+const nextConfig: NextConfig = {
+  poweredByHeader: false,
+  output: "export",
+  trailingSlash: true,
+  basePath: "/HujarmiLab",
+  assetPrefix: "/HujarmiLab/",
+  images: { unoptimized: true }
+};
+
 export default nextConfig;
