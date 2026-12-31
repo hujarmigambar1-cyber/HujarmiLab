@@ -4,20 +4,22 @@
 
 HUJARMI LAB is an independent personal technology platform exploring software engineering, artificial intelligence, cloud infrastructure, and digital innovation.
 
-## Website
+## Live website
 
-The initial Next.js application is now in the repository.
+Once GitHub Pages is enabled and the deployment workflow succeeds:
 
-### Run locally
+**https://hujarmigambar1-cyber.github.io/HujarmiLab/**
+
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
+Open http://localhost:3000. The GitHub Pages base path is applied to production builds.
 
-### Quality checks
+## Quality checks
 
 ```bash
 npm run lint
@@ -40,18 +42,21 @@ npm run build
 
 ## Featured work
 
-The homepage currently presents Kontrakanku, RookArena, KaggleOS, and RR-CloudLab as in-development or experimental work. Project details and statuses should be updated as their implementation changes.
+The homepage presents Kontrakanku, RookArena, KaggleOS, and RR-CloudLab as in-development or experimental work. Project details and statuses should be updated as implementation changes.
 
 ## Technology
 
-- Next.js
-- React
-- TypeScript
-- CSS design system
-- GitHub Actions for continuous integration
+- Next.js static export
+- React and TypeScript
+- Responsive CSS design system
+- GitHub Actions and GitHub Pages
 
-Cloudflare deployment is not configured yet. The final production domain is also not configured; metadata will be updated when a domain is selected.
+## Deployment
+
+The `.github/workflows/ci.yml` workflow validates the project, exports the static site, and deploys it to GitHub Pages on pushes to `main`.
+
+In repository settings, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions** if Pages has not been configured before.
 
 ## Current status
 
-The first homepage implementation and SVG brand assets are committed. This is an initial frontend foundation, not a verified production release. Automated checks are being added; deployment and cross-device browser testing remain outstanding.
+The initial frontend and SVG brand assets are committed. GitHub Pages deployment is automated, but the public site is not considered live until the first deployment completes successfully.
