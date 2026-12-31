@@ -1,3 +1,5 @@
+const assetBase = process.env.NODE_ENV === "production" ? "/HujarmiLab" : "";
+
 const disciplines = [
   { n:"01", title:"Software Engineering", detail:"Applications, platforms & systems", icon:"⌘" },
   { n:"02", title:"Artificial Intelligence", detail:"AI, intelligent agents & automation", icon:"✳" },
@@ -14,7 +16,7 @@ const Arrow = () => <span aria-hidden="true" className="arrow">↗</span>;
 export default function Home() {
  return <main>
   <header className="header">
-   <a className="brand" href="#home" aria-label="HUJARMI LAB home"><img src="/brand/hujarmi-lab-mark.svg" alt="" /><span><b>HUJARMI LAB</b><small>TECHNOLOGY &amp; INNOVATION</small></span></a>
+   <a className="brand" href="#home" aria-label="HUJARMI LAB home"><img src={`${assetBase}/brand/hujarmi-lab-mark.svg`} alt="" /><span><b>HUJARMI LAB</b><small>TECHNOLOGY &amp; INNOVATION</small></span></a>
    <nav aria-label="Main navigation"><a className="active" href="#home">Home</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#lab">Innovation Lab</a><a href="#insights">Insights</a></nav>
    <a className="header-cta" href="#contact">Let&apos;s Talk <Arrow /></a>
   </header>
@@ -37,10 +39,10 @@ export default function Home() {
    <div className="project-grid">{projects.map((p,i)=><article className="project" key={p.name}><div className={"project-art art-"+(i+1)}><small>HL / 0{i+1}</small><b>{p.letter}</b><span>{p.category}</span></div><div className="project-meta"><span>{p.category}</span><span>{p.status}</span></div><h3>{p.name}</h3><p>{p.description}</p><div className="tags">{p.tags.map(t=><span key={t}>{t}</span>)}</div></article>)}</div>
    <p className="disclaimer">Project descriptions reflect current development and experimentation. Features and availability may change.</p>
   </div></section>
-  <section className="shell about section" id="about"><div className="about-art"><img src="/brand/hujarmi-lab-mark.svg" alt="HUJARMI LAB H monogram"/></div><div><label>03 — ABOUT THE LAB</label><h2>Independent thinking.<br/><em>Practical building.</em></h2><p>HUJARMI LAB is a personal technology platform documenting the process of exploring ideas, engineering software, experimenting with AI, and learning through infrastructure projects.</p><p>Not a promise of perfection. A commitment to curiosity, honest experiments, and continuous improvement.</p><a className="text-link" href="#contact">More about this journey <Arrow/></a></div></section>
+  <section className="shell about section" id="about"><div className="about-art"><img src={`${assetBase}/brand/hujarmi-lab-mark.svg`} alt="HUJARMI LAB H monogram"/></div><div><label>03 — ABOUT THE LAB</label><h2>Independent thinking.<br/><em>Practical building.</em></h2><p>HUJARMI LAB is a personal technology platform documenting the process of exploring ideas, engineering software, experimenting with AI, and learning through infrastructure projects.</p><p>Not a promise of perfection. A commitment to curiosity, honest experiments, and continuous improvement.</p><a className="text-link" href="#contact">More about this journey <Arrow/></a></div></section>
   <section className="lab" id="lab"><div className="shell lab-inner"><div><label>04 — THE EXPERIMENTAL SPACE</label><h2>Welcome to the<br/><em>Innovation Lab.</em></h2></div><div><p>Where prototypes are tested, assumptions are challenged, and lessons are documented. Some experiments work. Others reveal what needs to change.</p><small>TEST / LEARN / ITERATE</small></div></div></section>
   <section className="shell section" id="insights"><div className="section-head"><div><label>05 — NOTES &amp; KNOWLEDGE</label><h2>Insights in<br/><em>progress.</em></h2></div><p>Technical notes, build logs, tutorials, and lessons from the lab. Articles will appear here as they are published.</p></div><div className="empty"><b>COMING INTO FOCUS</b><span>Ideas are being documented. Check back for field notes from the lab.</span><i>＋</i></div></section>
   <section className="contact" id="contact"><div className="shell"><label>HAVE AN IDEA?</label><h2>Let&apos;s build something<br/><em>meaningful.</em></h2><p>Open to thoughtful conversations and meaningful technology collaborations.</p><a className="button primary" href="https://github.com/hujarmigambar1-cyber">Connect on GitHub <Arrow/></a></div></section>
-  <footer><div className="shell footer-inner"><a className="brand" href="#home"><img src="/brand/hujarmi-lab-mark.svg" alt=""/><span><b>HUJARMI LAB</b><small>TECHNOLOGY &amp; INNOVATION</small></span></a><p>Explore. Experiment. Engineer.</p><small>© 2026 HUJARMI LAB. BUILT WITH CURIOSITY.</small></div></footer>
+  <footer><div className="shell footer-inner"><a className="brand" href="#home"><img src={`${assetBase}/brand/hujarmi-lab-mark.svg`} alt=""/><span><b>HUJARMI LAB</b><small>TECHNOLOGY &amp; INNOVATION</small></span></a><p>Explore. Experiment. Engineer.</p><small>© 2026 HUJARMI LAB. BUILT WITH CURIOSITY.</small></div></footer>
  </main>;
 }
